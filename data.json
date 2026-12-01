@@ -26,6 +26,11 @@
             "date": "2026-11-18"
         },
         {
+            "title": "[구인] [마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다",
+            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
+            "date": "2026-12-13"
+        },
+        {
             "title": "[구인] [MBC아카데미] 영화홍보마케팅&프로듀서 실무교육생 20명 모집! [홍보마케팅, 프로듀서, 기획, 제작, 예고편, 수입, 투자, 배급 등]",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-31"
@@ -44,14 +49,14 @@
             "title": "[구인] [채용] DGK(한국영화감독조합) 사무국 저작권팀 직원 채용 공고",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-07"
-        },
-        {
-            "title": "[구인] [채용] DGK(한국영화감독조합) 사무국 저작권팀 직원 채용 공고",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-07"
         }
     ],
     "cine21": [
+        {
+            "title": "채용\n\n화인컷\n[마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다\n2026-12-01",
+            "link": "https://cine21.com/community/recruit/view/?wr_id=22849",
+            "date": "2026-12-01"
+        },
         {
             "title": "채용\n\n(주)디스테이션\n영화배급사 디스테이션에서 마케팅 및 배급 직원을 모집합니다 ( ~ 12/11 )\n2026-11-30",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22847",
@@ -96,11 +101,6 @@
             "title": "채용\n\n㈜영화사그램\n콘텐츠 기획 및 마케팅 부문 신입 모집 공고\n2026-11-24",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22826",
             "date": "2026-11-24"
-        },
-        {
-            "title": "채용\n\n베이스캠프 A&C\n영화 디지털 마케팅 대행사 [베이스캠프 A&C] 경력직 채용 공고\n2026-11-23",
-            "link": "https://cine21.com/community/recruit/view/?wr_id=22824",
-            "date": "2026-11-23"
         }
     ],
     "krmedia": [
@@ -271,5 +271,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-11-30 22:17:18"
+    "last_updated": "2026-12-01 15:37:00"
 }
