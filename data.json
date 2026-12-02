@@ -53,6 +53,16 @@
     ],
     "cine21": [
         {
+            "title": "채용\n\n개인\n프리미어 프로 편집 알바 구합니다\n2026-12-02",
+            "link": "https://cine21.com/community/recruit/view/?wr_id=22852",
+            "date": "2026-12-02"
+        },
+        {
+            "title": "채용\n\n(주)미디어캐슬\n영화수입/배급사 [미디어캐슬] 홍보마케팅 경력 사원 채용 (~12/4)\n2026-12-01",
+            "link": "https://cine21.com/community/recruit/view/?wr_id=22850",
+            "date": "2026-12-01"
+        },
+        {
             "title": "채용\n\n화인컷\n[마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다\n2026-12-01",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22849",
             "date": "2026-12-01"
@@ -91,16 +101,6 @@
             "title": "채용\n\n모비\n영화/콘텐츠 홍보 마케팅사 신입/경력 모집 공고\n2026-11-26",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22831",
             "date": "2026-11-26"
-        },
-        {
-            "title": "채용\n\n앤드크레딧\n영화 마케팅&넷플릭스 콘텐츠 홍보 대행사 [앤드크레딧] 신입 사원을 모집합니다.\n2026-11-26",
-            "link": "https://cine21.com/community/recruit/view/?wr_id=22830",
-            "date": "2026-11-26"
-        },
-        {
-            "title": "채용\n\n㈜영화사그램\n콘텐츠 기획 및 마케팅 부문 신입 모집 공고\n2026-11-24",
-            "link": "https://cine21.com/community/recruit/view/?wr_id=22826",
-            "date": "2026-11-24"
         }
     ],
     "krmedia": [
@@ -271,5 +271,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-01 15:37:00"
+    "last_updated": "2026-12-02 21:12:39"
 }
