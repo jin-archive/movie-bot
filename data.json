@@ -26,6 +26,11 @@
             "date": "2026-11-18"
         },
         {
+            "title": "[구인] [하이컨셉픽쳐스 워크샵] 2027년 1월 개강 · 영화감독 / 뮤직비디오 / 작품반 / 배우과정 수강생 모집",
+            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
+            "date": "2026-12-31"
+        },
+        {
             "title": "[구인] [마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-13"
@@ -44,11 +49,6 @@
             "title": "[구인] '삶을 위한 영화 에세이 쓰기 수업'(온라인) 5기 참여자를 모집합니다.",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-17"
-        },
-        {
-            "title": "[구인] [채용] DGK(한국영화감독조합) 사무국 저작권팀 직원 채용 공고",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-07"
         }
     ],
     "cine21": [
@@ -271,5 +271,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-02 21:12:39"
+    "last_updated": "2026-12-04 00:48:27"
 }
