@@ -26,6 +26,11 @@
             "date": "2026-11-18"
         },
         {
+            "title": "[구인] 예술영화전용관 에무시네마 파트타이머 모집합니다.",
+            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
+            "date": "2026-12-31"
+        },
+        {
             "title": "[구인] [하이컨셉픽쳐스 워크샵] 2027년 1월 개강 · 영화감독 / 뮤직비디오 / 작품반 / 배우과정 수강생 모집",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-31"
@@ -44,11 +49,6 @@
             "title": "[구인] 제23회 미쟝센단편영화제 채용공고 (운영팀장, 홍보팀장)",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-11"
-        },
-        {
-            "title": "[구인] '삶을 위한 영화 에세이 쓰기 수업'(온라인) 5기 참여자를 모집합니다.",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-17"
         }
     ],
     "cine21": [
@@ -271,5 +271,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-05 07:14:46"
+    "last_updated": "2026-12-05 17:52:19"
 }
