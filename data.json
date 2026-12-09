@@ -1,6 +1,26 @@
 {
     "kofic": [
         {
+            "title": "[공지] 2027년 공무직(시설관리(소방·안전관리)) 공개채용 공고",
+            "link": "https://www.kofic.or.kr/kofic/business/board/selectBoardList.do?boardNumber=4#none",
+            "date": "2026-11-26"
+        },
+        {
+            "title": "[공지] 2027년 공무직(부산기장촬영소 미화) 공개채용 공고",
+            "link": "https://www.kofic.or.kr/kofic/business/board/selectBoardList.do?boardNumber=4#none",
+            "date": "2026-11-26"
+        },
+        {
+            "title": "[공지] 2027년 대체인력(일반사무) 공개채용 공고",
+            "link": "https://www.kofic.or.kr/kofic/business/board/selectBoardList.do?boardNumber=4#none",
+            "date": "2026-11-26"
+        },
+        {
+            "title": "[구인] [FVA x 21STUDIOS] BASIC CLASS 내 영화를 극장 스크린에 걸기!",
+            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
+            "date": "2026-12-31"
+        },
+        {
             "title": "[구인] [마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-13"
@@ -29,29 +49,14 @@
             "title": "[구인] [마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-13"
-        },
-        {
-            "title": "[구인] [MBC아카데미] 영화홍보마케팅&프로듀서 실무교육생 20명 모집! [홍보마케팅, 프로듀서, 기획, 제작, 예고편, 수입, 투자, 배급 등]",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-31"
-        },
-        {
-            "title": "[구인] 제23회 미쟝센단편영화제 채용공고 (운영팀장, 홍보팀장)",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-11"
-        },
-        {
-            "title": "[구인] '삶을 위한 영화 에세이 쓰기 수업'(온라인) 5기 참여자를 모집합니다.",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-17"
-        },
-        {
-            "title": "[구인] [채용] DGK(한국영화감독조합) 사무국 저작권팀 직원 채용 공고",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-07"
         }
     ],
     "cine21": [
+        {
+            "title": "채용\n\n화인컷\n[마케팅] 영화 제작/해외배급사 (주)화인컷에서 영상콘텐츠 해외배급을 위한 경력 사원을 모집합니다\n2026-12-08",
+            "link": "https://cine21.com/community/recruit/view/?wr_id=22868",
+            "date": "2026-12-08"
+        },
         {
             "title": "채용\n\n사단법인 부산국제단편영화제\n제44회 부산국제단편영화제 홍보팀장 채용 공고 (~12/13)\n2026-12-07",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22866",
@@ -96,11 +101,6 @@
             "title": "채용\n\n씨네21\n제23회 미쟝센단편영화제 채용공고 (운영팀장, 홍보팀장)\n2026-11-30",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22840",
             "date": "2026-11-30"
-        },
-        {
-            "title": "채용\n\n천만스토리연출학원\n시놉시스 강사 구인\n2026-11-29",
-            "link": "https://cine21.com/community/recruit/view/?wr_id=22839",
-            "date": "2026-11-29"
         }
     ],
     "krmedia": [
@@ -209,6 +209,11 @@
     ],
     "dureraum": [
         {
+            "title": "(재)영화의전당 하반기 신규직원 채용 경비...",
+            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=365",
+            "date": ""
+        },
+        {
             "title": "(재)영화의전당 하반기 신규직원 채용 서류...",
             "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=363",
             "date": ""
@@ -252,11 +257,6 @@
             "title": "(재)영화의전당 2026년 제1차 기간제 채용 ...",
             "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=346",
             "date": ""
-        },
-        {
-            "title": "(재)영화의전당 2025년 하반기 통합 채용 ...",
-            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=342",
-            "date": ""
         }
     ],
     "kmrb": [
@@ -271,5 +271,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-08 10:41:04"
+    "last_updated": "2026-12-09 10:53:42"
 }
