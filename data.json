@@ -209,6 +209,11 @@
     ],
     "dureraum": [
         {
+            "title": "(재)영화의전당 2026년 하반기 통합 채용 ...",
+            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=366",
+            "date": ""
+        },
+        {
             "title": "(재)영화의전당 하반기 신규직원 채용 경비...",
             "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=365",
             "date": ""
@@ -252,14 +257,19 @@
             "title": "2026년도 상반기 영화의전당 통합채용 공고",
             "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=348",
             "date": "2026-04-15"
-        },
-        {
-            "title": "(재)영화의전당 2026년 제1차 기간제 채용 ...",
-            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=346",
-            "date": ""
         }
     ],
     "kmrb": [
+        {
+            "title": "영상물등급위원회 2027년도 체험형 청년인턴(장애인) 채용공고",
+            "link": "https://www.kmrb.or.kr/main/na/ntt/selectNttInfo.do?mi=1111&bbsId=1009&nttSn=99986",
+            "date": "2026-12-09"
+        },
+        {
+            "title": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용공고",
+            "link": "https://www.kmrb.or.kr/main/na/ntt/selectNttInfo.do?mi=1111&bbsId=1009&nttSn=99985",
+            "date": "2026-12-09"
+        },
         {
             "title": "영상물등급위원회 2026년도 제3차 기간제계약직(휴직대체) 채용 일정 변경 공고",
             "link": "https://www.kmrb.or.kr/main/na/ntt/selectNttInfo.do?mi=1111&bbsId=1009&nttSn=97666",
@@ -271,5 +281,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-09 10:53:42"
+    "last_updated": "2026-12-10 14:06:15"
 }
