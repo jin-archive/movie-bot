@@ -16,6 +16,11 @@
             "date": "2026-11-26"
         },
         {
+            "title": "[구인] [하이컨셉픽쳐스 워크샵] 2027년 1월 개강 · 영화감독 / 뮤직비디오 / 작품반 / 배우과정 수강생 모집",
+            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
+            "date": "2026-12-31"
+        },
+        {
             "title": "[구인] [2027 모모 영화학교] 현대 예술영화의 거장 I : 2000년대 이후 작가주의 감독과 연출론 (1.8-2.25)",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2027-02-25"
@@ -44,11 +49,6 @@
             "title": "[구인] [하이컨셉픽쳐스 워크샵] 2027년 1월 개강 · 영화감독 / 뮤직비디오 / 작품반 / 배우과정 수강생 모집",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-31"
-        },
-        {
-            "title": "[구인] 제44회 부산국제단편영화제 홍보팀장 채용 공고 (~12/13)",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-13"
         }
     ],
     "cine21": [
@@ -210,6 +210,16 @@
     "dureraum": [
         {
             "title": "(재)영화의전당 2026년 하반기 통합 채용 ...",
+            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=368",
+            "date": ""
+        },
+        {
+            "title": "(재)영화의전당 2026년 제4차 기간제 채용 ...",
+            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=367",
+            "date": ""
+        },
+        {
+            "title": "(재)영화의전당 2026년 하반기 통합 채용 ...",
             "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=366",
             "date": ""
         },
@@ -247,16 +257,6 @@
             "title": "(재)영화의전당 상반기 신규직원 채용 필기...",
             "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=352",
             "date": ""
-        },
-        {
-            "title": "(재)영화의전당 2026년 제2차 기간제 채용 ...",
-            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=351",
-            "date": ""
-        },
-        {
-            "title": "2026년도 상반기 영화의전당 통합채용 공고",
-            "link": "https://www.dureraum.org/bcc/board/view.do?rbsIdx=64&idx=348",
-            "date": "2026-04-15"
         }
     ],
     "kmrb": [
@@ -281,5 +281,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-14 13:38:27"
+    "last_updated": "2026-12-15 19:17:01"
 }
