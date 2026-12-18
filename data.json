@@ -16,6 +16,11 @@
             "date": "2026-11-26"
         },
         {
+            "title": "[구인] [온라인 국비교육] 생성형AI + 3D + 언리얼엔진 컨텐츠 전문가 양성 과정 12/30 개강 모집 | MBC+ 엠플러닝",
+            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
+            "date": "2026-12-31"
+        },
+        {
             "title": "[구인] [MBC아카데미] 영화홍보마케팅&프로듀서 실무교육생 20명 모집! [홍보마케팅, 프로듀서, 기획, 제작, 예고편, 수입, 투자, 배급 등]",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2026-12-18"
@@ -44,14 +49,14 @@
             "title": "[구인] [2027 모모 영화학교] 현대 예술영화의 거장 I : 2000년대 이후 작가주의 감독과 연출론 (1.8-2.25)",
             "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
             "date": "2027-02-25"
-        },
-        {
-            "title": "[구인] [MBC아카데미] 영화 홍보마케팅, 프로듀서, 기획, 제작, 예고편, 수입, 투자, 배급 실무교육생 모집!!",
-            "link": "https://www.kofic.or.kr/kofic/business/infm/findJobList.do#none",
-            "date": "2026-12-31"
         }
     ],
     "cine21": [
+        {
+            "title": "채용\n\n전주국제영화제조직위원회\n제28회 전주국제영화제 단기 스태프 모집_2차\n2026-12-18",
+            "link": "https://cine21.com/community/recruit/view/?wr_id=22889",
+            "date": "2026-12-18"
+        },
         {
             "title": "채용\n\n(주)넥스트뷰\n2026년 (주)넥스트뷰 모션팀 팀원 모집\n2026-12-16",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22884",
@@ -95,11 +100,6 @@
         {
             "title": "채용\n\n(주)미디어캐슬\n영화수입/배급사 [미디어캐슬] 해외사업팀 신입 사원 채용 (~12/31)\n2026-12-04",
             "link": "https://cine21.com/community/recruit/view/?wr_id=22857",
-            "date": "2026-12-04"
-        },
-        {
-            "title": "채용\n\n씨네21\n씨네21 사업기획1팀장 채용 공고\n2026-12-04",
-            "link": "https://cine21.com/community/recruit/view/?wr_id=22856",
             "date": "2026-12-04"
         }
     ],
@@ -281,5 +281,5 @@
             "date": "2026-05-04"
         }
     ],
-    "last_updated": "2026-12-18 04:55:54"
+    "last_updated": "2026-12-18 11:05:58"
 }
